@@ -1,0 +1,2666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Days Google AdSense: Beginner to Pro</title>
+        <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '645305658614276');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=645305658614276&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --accent-gradient: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            --success-gradient: linear-gradient(135deg, #00b894, #00cec9);
+            --dark-bg: #0f0f23;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --text-primary: #1a1a1a;
+            --text-secondary: #6b7280;
+            --border-radius: 16px;
+            --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.12);
+            --shadow-hover: 0 20px 64px rgba(0, 0, 0, 0.2);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            
+            /* Responsive spacing variables */
+            --section-padding: clamp(60px, 8vh, 120px);
+            --container-padding: clamp(20px, 5vw, 40px);
+            --card-padding: clamp(20px, 4vw, 40px);
+            --gap-small: clamp(16px, 3vw, 24px);
+            --gap-medium: clamp(24px, 4vw, 32px);
+            --gap-large: clamp(32px, 6vw, 60px);
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--dark-bg);
+            overflow-x: hidden;
+            font-size: clamp(14px, 1.6vw, 16px);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+            width: 100%;
+        }
+        
+        /* Static Background */
+        .static-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+            background: transparent;
+            padding: var(--section-padding) 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            padding: var(--card-padding);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 900px;
+            width: 100%;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem);
+            font-weight: 900;
+            margin-bottom: var(--gap-small);
+            background: linear-gradient(135deg, #ffffff, #f0f0f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            margin-bottom: var(--gap-medium);
+            font-weight: 500;
+            opacity: 0.95;
+        }
+        
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: var(--gap-medium);
+            margin: var(--gap-large) 0;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stat-item {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: var(--gap-small);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .stat-number {
+            display: block;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: #ffd700;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            line-height: 1.1;
+        }
+        
+        .stat-label {
+            font-size: clamp(0.75rem, 1.5vw, 0.9rem);
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--accent-gradient);
+            color: white;
+            padding: clamp(14px, 3vw, 20px) clamp(28px, 6vw, 48px);
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            font-weight: 700;
+            transition: var(--transition);
+            box-shadow: 0 8px 32px rgba(255, 107, 107, 0.4);
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            min-width: 200px;
+            justify-content: center;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 36px rgba(255, 107, 107, 0.5);
+        }
+        
+        /* Glass cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: var(--card-padding);
+            transition: var(--transition);
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        /* Problem Section */
+        .problem-section {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            position: relative;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--gap-large);
+        }
+        
+        .section-title {
+            font-size: clamp(1.8rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: var(--gap-small);
+            background: linear-gradient(135deg, #ff6b6b, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        
+        .section-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: var(--gap-medium);
+        }
+        
+        .problem-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            padding: var(--card-padding);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .problem-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(255, 107, 107, 0.3);
+        }
+        
+        .problem-icon {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin-bottom: var(--gap-small);
+            filter: drop-shadow(0 0 20px rgba(255, 107, 107, 0.5));
+        }
+        
+        .problem-card h3 {
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #ff6b6b;
+        }
+        
+        .problem-card p {
+            font-size: clamp(0.9rem, 2vw, 1rem);
+            line-height: 1.6;
+        }
+        
+        /* Solution Section */
+        .solution-section {
+            padding: var(--section-padding) 0;
+            background: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: var(--gap-medium);
+            margin-top: var(--gap-large);
+        }
+        
+        .feature-card {
+            background: white;
+            padding: var(--card-padding);
+            border-radius: 20px;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary-gradient);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+        
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .feature-card h3 {
+            font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+        
+        .feature-card p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+        }
+        
+        /* Social Proof */
+        .social-proof {
+            padding: var(--section-padding) 0;
+            background: #f8fafc;
+            text-align: center;
+        }
+        
+        .proof-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+            gap: var(--gap-medium);
+            margin: var(--gap-large) 0;
+        }
+        
+        .proof-stat {
+            padding: var(--card-padding);
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+        
+        .proof-stat:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .proof-number {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 900;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            line-height: 1.1;
+        }
+        
+        .proof-label {
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+        
+        /* Story Sections */
+        .story-section {
+            padding: var(--section-padding) 0;
+        }
+        
+        .story-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .story-card {
+            background: #f8fafc;
+            padding: var(--card-padding);
+            border-radius: 20px;
+            margin-bottom: var(--gap-large);
+            text-align: left;
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .story-card p {
+            font-size: clamp(1rem, 2.2vw, 1.2rem);
+            line-height: 1.8;
+            color: var(--text-primary);
+            margin-bottom: var(--gap-small);
+        }
+        
+        .before-after {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--gap-large);
+            margin-top: var(--gap-large);
+        }
+        
+        .before-after > div {
+            text-align: center;
+            padding: var(--gap-medium);
+            border-radius: 16px;
+            transition: var(--transition);
+        }
+        
+        .before-after .before {
+            background: rgba(231, 76, 60, 0.1);
+            border: 2px solid rgba(231, 76, 60, 0.2);
+        }
+        
+        .before-after .after {
+            background: rgba(0, 184, 148, 0.1);
+            border: 2px solid rgba(0, 184, 148, 0.2);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: var(--section-padding) 0;
+            background: var(--dark-bg);
+            color: white;
+            position: relative;
+        }
+        
+        .testimonial-carousel {
+            position: relative;
+            overflow: hidden;
+            margin-top: var(--gap-large);
+        }
+        
+        .testimonial {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 0 var(--gap-medium);
+            margin-bottom: var(--gap-large);
+        }
+        
+        .testimonial-content {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            font-style: italic;
+            margin-bottom: var(--gap-medium);
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+        
+        .testimonial img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: var(--gap-small);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        
+        .author-avatar {
+            width: clamp(50px, 8vw, 60px);
+            height: clamp(50px, 8vw, 60px);
+            border-radius: 50%;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .author-info h4 {
+            font-weight: 600;
+            margin-bottom: 4px;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+        
+        .author-info p {
+            opacity: 0.7;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+        }
+        
+        /* Pricing Section */
+        .pricing-section {
+            padding: var(--section-padding) 0;
+            background: white;
+            position: relative;
+        }
+        
+        .pricing-container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 24px;
+            padding: var(--card-padding);
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.15);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--primary-gradient);
+            border-radius: 24px;
+            padding: 2px;
+            z-index: -1;
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: xor;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+        }
+        
+        .price-tag {
+            display: inline-block;
+            background: var(--accent-gradient);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: var(--gap-medium);
+        }
+        
+        .price-display {
+            margin-bottom: var(--gap-medium);
+        }
+        
+        .original-price {
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            text-decoration: line-through;
+            color: #999;
+            margin-bottom: 8px;
+        }
+        
+        .current-price {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 900;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+        
+        .savings-badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+            font-weight: 600;
+            margin-top: 16px;
+        }
+        
+        .features-list {
+            text-align: left;
+            margin-bottom: var(--gap-medium);
+            list-style: none;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .features-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 16px;
+            font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+            line-height: 1.5;
+        }
+        
+        .features-list .check {
+            background: #10b981;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        
+        /* Countdown Timer - Enhanced */
+        .countdown-section {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: var(--section-padding) 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .countdown-title {
+            font-size: clamp(1.5rem, 4vw, 2.2rem);
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .countdown-subtitle {
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
+            opacity: 0.95;
+            margin-bottom: var(--gap-medium);
+            font-weight: 500;
+        }
+
+        .countdown-timer {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(12px, 3vw, 24px);
+            margin: var(--gap-medium) auto;
+            max-width: 600px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            padding: clamp(16px, 4vw, 30px) clamp(12px, 3vw, 20px);
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            min-width: 0;
+        }
+        
+        .countdown-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            border-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+        }
+
+        .countdown-number {
+            font-size: clamp(1.5rem, 5vw, 3rem);
+            font-weight: 900;
+            display: block;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+            margin-bottom: 8px;
+            font-family: 'Inter', monospace;
+            position: relative;
+            line-height: 1;
+        }
+        
+        .countdown-number.urgent {
+            animation: pulse-urgent 1s infinite;
+            color: #ffd700;
+        }
+        
+        @keyframes pulse-urgent {
+            0%, 100% {
+                transform: scale(1);
+                text-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+            }
+            50% {
+                transform: scale(1.05);
+                text-shadow: 0 0 40px rgba(255, 215, 0, 1);
+            }
+        }
+
+        .countdown-label {
+            font-size: clamp(0.7rem, 1.5vw, 0.95rem);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            opacity: 0.9;
+            font-weight: 600;
+        }
+        
+        .countdown-progress {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ffd700, #ffed4e);
+            border-radius: 0 0 20px 20px;
+            transition: width 1s ease;
+        }
+        
+        .countdown-warning {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px 30px;
+            margin: 30px auto 0;
+            max-width: 500px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .countdown-warning.expired {
+            background: rgba(231, 76, 60, 0.2);
+            border-color: rgba(231, 76, 60, 0.4);
+        }
+        
+        .countdown-benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: clamp(12px, 3vw, 20px);
+            margin-top: var(--gap-medium);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .countdown-benefit {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 15px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-align: left;
+        }
+        
+        .countdown-benefit-icon {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            flex-shrink: 0;
+        }
+        
+        /* Bonus Section */
+        .bonus-section {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(135deg, #2d3436, #636e72);
+            color: white;
+        }
+        
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: var(--gap-medium);
+            margin-top: var(--gap-large);
+        }
+        
+        .bonus-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            padding: var(--card-padding);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+        
+        .bonus-item:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .bonus-value {
+            display: inline-block;
+            background: #ffd700;
+            color: #2d3436;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+            margin-bottom: 16px;
+        }
+        
+        .bonus-item h3 {
+            font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+        
+        .bonus-item p {
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        
+        /* Guarantee Section */
+        .guarantee {
+            background: var(--success-gradient);
+            color: white;
+            padding: var(--section-padding) 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .guarantee-badge {
+            display: inline-block;
+            background: white;
+            color: #00b894;
+            padding: clamp(16px, 4vw, 24px) clamp(24px, 6vw, 40px);
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+            margin-bottom: var(--gap-medium);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .guarantee h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+        
+        .guarantee p {
+            font-size: clamp(1rem, 2.2vw, 1.3rem);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+        
+        .guarantee p:last-child {
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Urgency Bar */
+        .urgency-bar {
+            background: linear-gradient(90deg, #e74c3c, #c0392b);
+            color: white;
+            padding: clamp(12px, 2vw, 16px);
+            text-align: center;
+            font-weight: 700;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            font-size: clamp(0.8rem, 1.8vw, 1rem);
+        }
+        
+        /* Footer */
+        footer {
+            background: #000;
+            color: white;
+            padding: var(--section-padding) 0 40px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.8;
+        }
+        
+        .footer-content h3 {
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            margin-bottom: 20px;
+        }
+        
+        .footer-content p {
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+            margin-bottom: 30px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: clamp(20px, 5vw, 30px);
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        /* Modal Styles for Privacy Policy and Terms */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+            z-index: 10001;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-container {
+            background: white;
+            border-radius: 20px;
+            max-width: min(800px, 90vw);
+            width: 100%;
+            max-height: 85vh;
+            position: relative;
+            transform: scale(0.8) translateY(50px);
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-overlay.active .modal-container {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-header {
+            background: var(--primary-gradient);
+            color: white;
+            padding: clamp(20px, 4vw, 30px) clamp(25px, 5vw, 40px) clamp(15px, 3vw, 20px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .modal-header h2 {
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            font-weight: 700;
+            margin: 0;
+            flex: 1;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            color: white;
+            cursor: pointer;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+            margin-left: 20px;
+        }
+
+        .modal-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .modal-content {
+            padding: clamp(20px, 4vw, 30px) clamp(25px, 5vw, 40px) clamp(30px, 6vw, 40px);
+            overflow-y: auto;
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .modal-content h3 {
+            color: var(--text-primary);
+            font-size: clamp(1.1rem, 2.2vw, 1.2rem);
+            font-weight: 700;
+            margin: clamp(20px, 4vw, 25px) 0 clamp(12px, 2.5vw, 15px);
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 8px;
+        }
+
+        .modal-content p {
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+        }
+
+        .modal-content ul {
+            margin: 15px 0 20px clamp(15px, 3vw, 20px);
+            color: var(--text-secondary);
+        }
+
+        .modal-content ul li {
+            margin-bottom: 8px;
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+        }
+
+        .modal-content a {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .modal-content a:hover {
+            text-decoration: underline;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #ffd700, #ffb347);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+        
+        .risk-reversal {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            color: white;
+            text-align: center;
+        }
+        
+        .objection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: var(--gap-medium);
+            margin-top: var(--gap-large);
+        }
+        
+        .objection-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            padding: var(--card-padding);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .objection-card h3 {
+            color: #ff6b6b;
+            margin-bottom: 16px;
+            font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+        }
+        
+        .objection-answer {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #ffd700;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+        
+        .objection-card p {
+            font-size: clamp(0.9rem, 1.8vw, 1rem);
+            line-height: 1.6;
+        }
+
+        /* ENHANCED RESPONSIVE DESIGN - MOBILE FIRST APPROACH */
+        
+        /* Extra Small Mobile (280px - 374px) */
+        @media (max-width: 374px) {
+            :root {
+                --section-padding: 40px 0;
+                --container-padding: 12px;
+                --card-padding: 16px;
+                --gap-small: 8px;
+                --gap-medium: 12px;
+                --gap-large: 20px;
+            }
+            
+            .hero {
+                min-height: 100svh;
+                padding: 30px 0 15px;
+            }
+            
+            .hero-content {
+                padding: 20px 16px;
+                border-radius: 12px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+                line-height: 1.1;
+                margin-bottom: 12px;
+            }
+            
+            .hero-subtitle {
+                font-size: 0.95rem;
+                margin-bottom: 16px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 8px;
+                max-width: 240px;
+                margin: 16px auto;
+            }
+            
+            .stat-item {
+                padding: 8px 12px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .stat-number {
+                font-size: 1.3rem;
+            }
+            
+            .stat-label {
+                font-size: 0.7rem;
+                text-align: right;
+                margin-top: 0;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
+                max-width: 260px;
+            }
+            
+            .countdown-item {
+                padding: 10px 6px;
+                border-radius: 12px;
+            }
+            
+            .countdown-number {
+                font-size: 1.2rem;
+                margin-bottom: 4px;
+            }
+            
+            .countdown-label {
+                font-size: 0.6rem;
+                letter-spacing: 0.5px;
+            }
+            
+            .cta-button {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+                min-width: 180px;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+                line-height: 1.1;
+            }
+            
+            .section-subtitle {
+                font-size: 0.9rem;
+            }
+            
+            .features-list li {
+                font-size: 0.85rem;
+                gap: 6px;
+            }
+            
+            .features-list .check {
+                width: 18px;
+                height: 18px;
+                font-size: 0.65rem;
+            }
+        }
+        
+        /* Small Mobile (375px - 479px) */
+        @media (min-width: 375px) and (max-width: 479px) {
+            :root {
+                --section-padding: 50px 0;
+                --container-padding: 16px;
+                --card-padding: 18px;
+                --gap-small: 12px;
+                --gap-medium: 16px;
+                --gap-large: 24px;
+            }
+            
+            .hero {
+                padding: 35px 0 20px;
+            }
+            
+            .hero-content {
+                padding: 24px 18px;
+                border-radius: 16px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+                margin-bottom: 16px;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+                margin-bottom: 20px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 12px;
+                max-width: 280px;
+                margin: 20px auto;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+                max-width: 300px;
+            }
+            
+            .countdown-item {
+                padding: 12px 8px;
+                border-radius: 14px;
+            }
+            
+            .countdown-number {
+                font-size: 1.4rem;
+                margin-bottom: 6px;
+            }
+            
+            .countdown-label {
+                font-size: 0.65rem;
+            }
+            
+            .countdown-benefits {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            
+            .countdown-benefit {
+                padding: 12px 14px;
+                font-size: 0.8rem;
+                text-align: center;
+                flex-direction: column;
+                gap: 6px;
+            }
+        }
+        
+        /* Large Mobile (480px - 599px) */
+        @media (min-width: 480px) and (max-width: 599px) {
+            :root {
+                --section-padding: 60px 0;
+                --container-padding: 20px;
+                --card-padding: 22px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 450px;
+            }
+            
+            .stat-item {
+                flex-direction: column;
+                text-align: center;
+                padding: 14px;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(4, 1fr);
+                max-width: 420px;
+                gap: 10px;
+            }
+            
+            .countdown-item {
+                padding: 14px 10px;
+            }
+            
+            .countdown-number {
+                font-size: 1.6rem;
+            }
+            
+            .countdown-label {
+                font-size: 0.7rem;
+            }
+            
+            .countdown-benefits {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            
+            .countdown-benefit {
+                text-align: left;
+                flex-direction: row;
+                gap: 8px;
+            }
+        }
+        
+        /* Small Tablet (600px - 767px) */
+        @media (min-width: 600px) and (max-width: 767px) {
+            :root {
+                --section-padding: 70px 0;
+                --container-padding: 24px;
+                --card-padding: 26px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 500px;
+            }
+            
+            .problem-grid,
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+            
+            .proof-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 18px;
+            }
+            
+            .countdown-timer {
+                max-width: 500px;
+                gap: 12px;
+            }
+            
+            .countdown-item {
+                padding: 16px 12px;
+            }
+            
+            .countdown-number {
+                font-size: 1.8rem;
+            }
+            
+            .countdown-benefits {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+            
+            .before-after {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            
+            .testimonial img {
+                max-width: 300px;
+            }
+        }
+        
+        /* Large Tablet (768px - 1023px) */
+        @media (min-width: 768px) and (max-width: 1023px) {
+            :root {
+                --section-padding: 80px 0;
+                --container-padding: 30px;
+                --card-padding: 30px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 600px;
+            }
+            
+            .problem-grid,
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            
+            .bonus-grid,
+            .objection-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            
+            .proof-stats {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 20px;
+            }
+            
+            .countdown-timer {
+                max-width: 600px;
+                gap: 16px;
+            }
+            
+            .countdown-item {
+                padding: 20px 16px;
+            }
+            
+            .countdown-number {
+                font-size: 2.2rem;
+            }
+            
+            .countdown-label {
+                font-size: 0.8rem;
+            }
+            
+            .countdown-benefits {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 16px;
+            }
+            
+            .before-after {
+                grid-template-columns: repeat(2, 1fr);
+                align-items: center;
+                gap: 30px;
+            }
+            
+            .testimonial img {
+                max-width: 400px;
+            }
+        }
+        
+        /* Small Desktop (1024px - 1199px) */
+        @media (min-width: 1024px) and (max-width: 1199px) {
+            .problem-grid,
+            .features-grid,
+            .objection-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 28px;
+            }
+            
+            .bonus-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 28px;
+            }
+            
+            .countdown-timer {
+                max-width: 700px;
+                gap: 20px;
+            }
+            
+            .countdown-item {
+                padding: 24px 20px;
+            }
+            
+            .countdown-number {
+                font-size: 2.5rem;
+            }
+            
+            .countdown-benefits {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 20px;
+            }
+            
+            .before-after {
+                grid-template-columns: repeat(3, 1fr);
+                align-items: center;
+                gap: 32px;
+            }
+            
+            .before-after > div:nth-child(2) {
+                font-size: 2rem;
+                color: var(--text-secondary);
+            }
+        }
+        
+        /* Large Desktop (1200px - 1399px) */
+        @media (min-width: 1200px) and (max-width: 1399px) {
+            .container {
+                max-width: 1200px;
+                padding: 0 40px;
+            }
+            
+            .countdown-timer {
+                max-width: 800px;
+                gap: 24px;
+            }
+            
+            .countdown-item {
+                padding: 28px 24px;
+            }
+            
+            .countdown-number {
+                font-size: 3rem;
+            }
+            
+            .countdown-label {
+                font-size: 0.9rem;
+            }
+        }
+        
+        /* Ultra-wide Desktop (1400px+) */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1400px;
+                padding: 0 60px;
+            }
+            
+            .problem-grid,
+            .features-grid,
+            .objection-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 32px;
+            }
+            
+            .bonus-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 32px;
+            }
+            
+            .countdown-timer {
+                max-width: 900px;
+                gap: 28px;
+            }
+            
+            .countdown-item {
+                padding: 32px 28px;
+            }
+            
+            .countdown-number {
+                font-size: 3.5rem;
+            }
+            
+            .countdown-label {
+                font-size: 1rem;
+            }
+        }
+        
+        /* Landscape Mobile Optimization */
+        @media (max-height: 500px) and (orientation: landscape) and (max-width: 1023px) {
+            .hero {
+                min-height: auto;
+                padding: 20px 0;
+            }
+            
+            .hero-content {
+                padding: 16px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+                margin-bottom: 12px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(3, 1fr);
+                margin: 16px auto;
+                gap: 12px;
+                max-width: 480px;
+            }
+            
+            .stat-item {
+                padding: 10px 12px;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 8px;
+                max-width: 400px;
+            }
+            
+            .countdown-item {
+                padding: 8px 6px;
+            }
+            
+            .countdown-number {
+                font-size: 1.2rem;
+            }
+            
+            .countdown-label {
+                font-size: 0.6rem;
+            }
+        }
+        
+        /* High DPI/Retina Displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .hero-content,
+            .glass-card,
+            .problem-card,
+            .bonus-item,
+            .countdown-item {
+                backdrop-filter: blur(25px);
+            }
+            
+            .modal-container {
+                backdrop-filter: blur(20px);
+            }
+            
+            .cta-button {
+                box-shadow: 0 8px 32px rgba(255, 107, 107, 0.5);
+            }
+        }
+        
+        /* Improved Touch Targets for Mobile */
+        @media (max-width: 768px) {
+            .cta-button {
+                min-height: 48px;
+                min-width: 200px;
+                padding: 14px 24px;
+                font-size: 1rem;
+            }
+            
+            .modal-close {
+                min-width: 44px;
+                min-height: 44px;
+            }
+            
+            .footer-links a {
+                padding: 8px 12px;
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+        
+        /* Reduced Motion Preferences */
+        @media (prefers-reduced-motion: reduce) {
+            .countdown-number.urgent {
+                animation: none;
+            }
+            
+            .cta-button:hover,
+            .glass-card:hover,
+            .problem-card:hover,
+            .feature-card:hover,
+            .proof-stat:hover,
+            .bonus-item:hover {
+                transform: none;
+            }
+            
+            * {
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .urgency-bar,
+            .static-bg,
+            .countdown-section {
+                display: none !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+                font-size: 12pt;
+                line-height: 1.4;
+            }
+            
+            .hero,
+            .problem-section,
+            .testimonials,
+            .bonus-section,
+            .guarantee,
+            .risk-reversal {
+                background: white !important;
+                color: black !important;
+                page-break-inside: avoid;
+            }
+            
+            .cta-button {
+                border: 2px solid black !important;
+                background: white !important;
+                color: black !important;
+                padding: 8px 16px !important;
+                font-size: 11pt !important;
+            }
+            
+            .container {
+                max-width: none !important;
+                padding: 0 !important;
+            }
+            
+            .section-title {
+                font-size: 18pt !important;
+            }
+            
+            .section-subtitle {
+                font-size: 12pt !important;
+            }
+        }
+        
+        /* Dark Mode Support */
+        @media (prefers-color-scheme: dark) {
+            .modal-container {
+                background: #1a1a2e;
+                color: white;
+            }
+            
+            .modal-content {
+                color: #e0e0e0;
+            }
+            
+            .modal-content h3 {
+                color: white;
+                border-bottom-color: #636e72;
+            }
+            
+            .modal-content p {
+                color: #b0b0b0;
+            }
+        }
+        
+        /* Container Queries (for modern browsers) */
+        @supports (container-type: inline-size) {
+            .hero-content,
+            .pricing-container {
+                container-type: inline-size;
+            }
+            
+            @container (max-width: 600px) {
+                .hero-stats {
+                    grid-template-columns: 1fr;
+                }
+                
+                .features-list {
+                    max-width: 100%;
+                }
+            }
+            
+            @container (min-width: 601px) and (max-width: 800px) {
+                .hero-stats {
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="static-bg"></div>
+    
+    <!-- Kit.com Integration -->
+    <script async data-uid="7de5e64bae" src="https://primeaura.kit.com/7de5e64bae/index.js"></script>
+
+    <!-- Urgency Bar -->
+    <div class="urgency-bar">
+        <span>🚨 FLASH SALE: 72% OFF - Limited Time Offer - Price Increases Soon! 🚨</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div style="background: rgba(255, 107, 107, 0.2); color: #ff6b6b; padding: 8px 20px; border-radius: 50px; font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 24px; display: inline-block;">
+                    LIMITED TIME: 72% OFF
+                </div>
+                <h1>Turn Your Website Into a <span class="highlight">$5,000+/Month</span> AdSense ATM Machine</h1>
+                <p class="hero-subtitle">The Underground AdSense System That's Generated Over <strong>$2.3 Million</strong> for Our Students - Even Complete Beginners</p>
+                <p style="font-size: 1.1rem; margin-bottom: 32px; opacity: 0.9; max-width: 700px; margin-left: auto; margin-right: auto;">
+                    This is the same proven system I used to escape my dead-end job and build a $12,000+/month passive income empire. Now it's your turn to break free from financial stress forever.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2,847+</span>
+                        <span class="stat-label">Success Stories</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">$2.3M+</span>
+                        <span class="stat-label">Student Earnings</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98.2%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+                
+                <a href="https://javis1225.gumroad.com/l/Primeaura" class="cta-button" target="_blank">
+                    <span>🚀 GET INSTANT ACCESS - $27</span>
+                </a>
+                
+                <p style="margin-top: 24px; opacity: 0.8; font-size: 0.9rem;">
+                    ⏰ 60-Day Money-Back Guarantee | ✅ Instant Access | 🔥 Limited Time Offer
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Story Section -->
+    <section class="story-section" style="background: white;">
+        <div class="container">
+            <div class="story-content">
+                <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 40px; color: var(--text-primary);">
+                    From $3/Day to $12,000/Month: My AdSense Journey
+                </h2>
+                
+                <div class="story-card">
+                    <p>
+                        Three years ago, I was a struggling college student working part-time at a coffee shop, barely making ends meet. My AdSense account was earning a pathetic <strong>$3 per day</strong> from a blog I'd been running for months.
+                    </p>
+                    
+                    <p>
+                        I remember the exact moment everything changed. It was 2 AM, and I was scrolling through my AdSense dashboard, seeing yet another day of disappointing earnings. I felt like giving up. But then I discovered a small optimization technique that <strong>tripled my earnings overnight</strong>.
+                    </p>
+                    
+                    <p>
+                        That one change led to another, then another. Within 30 days, I went from $3/day to $127/day. Within 6 months, I was earning more from AdSense than my friends were making at their full-time jobs.
+                    </p>
+                    
+                    <p style="margin-bottom: 0;">
+                        Today, my AdSense empire generates <strong>over $12,000 per month</strong> across multiple sites, and I've helped 2,847+ students achieve similar results. What you're about to learn is the exact system that transformed my life.
+                    </p>
+                </div>
+                
+                <div class="before-after">
+                    <div class="before">
+                        <div style="font-size: 2.5rem; font-weight: 900; color: #e74c3c; margin-bottom: 8px;">Before</div>
+                        <div style="font-size: 1.8rem; font-weight: 600; color: var(--text-secondary);">$3/day</div>
+                        <div style="font-size: 1rem; color: var(--text-secondary);">Struggling & Frustrated</div>
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-secondary);">→</div>
+                    <div class="after">
+                        <div style="font-size: 2.5rem; font-weight: 900; color: #00b894; margin-bottom: 8px;">After</div>
+                        <div style="font-size: 1.8rem; font-weight: 600; color: var(--text-secondary);">$12,000+/month</div>
+                        <div style="font-size: 1rem; color: var(--text-secondary);">Financial Freedom</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Success Story -->
+    <section style="padding: var(--section-padding) 0; background: linear-gradient(135deg, #74b9ff, #0984e3); color: white;">
+        <div class="container">
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 60px; text-align: center;">
+                    The Moment Everything Changed for Sarah
+                </h2>
+                
+                <div class="before-after">
+                    <div>
+                        <div style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); padding: 40px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.2);">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; color: #ffd700;">Month 1: The Struggle</h3>
+                            <p style="font-size: 1.1rem; line-height: 1.7; margin-bottom: 20px;">
+                                Sarah was a single mom working two jobs, desperately trying to find a way to earn extra income online. Her blog had decent traffic, but AdSense was only bringing in $4-6 per day.
+                            </p>
+                            <div style="font-size: 2rem; font-weight: 900; color: #ff6b6b;">$150/month</div>
+                            <div style="font-size: 0.9rem; opacity: 0.8;">Barely covering hosting costs</div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); padding: 40px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.2);">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; color: #ffd700;">Month 2: The Breakthrough</h3>
+                            <p style="font-size: 1.1rem; line-height: 1.7; margin-bottom: 20px;">
+                                After implementing just the first week of our system, Sarah's earnings jumped to $47/day. By week 3, she was consistently hitting $80+ daily. The transformation was incredible.
+                            </p>
+                            <div style="font-size: 2rem; font-weight: 900; color: #00b894;">$2,847/month</div>
+                            <div style="font-size: 0.9rem; opacity: 0.8;">More than her part-time job!</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 60px; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); padding: 40px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.2);">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; color: #ffd700;">The Moment That Changed Everything</h3>
+                    <p style="font-size: 1.3rem; font-style: italic; line-height: 1.8; margin-bottom: 30px;">
+                        "I remember logging into my AdSense dashboard on day 18 and seeing $127 for a single day. I actually thought it was a mistake. I refreshed the page three times. When I realized it was real, I cried. For the first time in years, I saw a path to financial freedom."
+                    </p>
+                    <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;">
+                        <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(255, 255, 255, 0.2); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold;">S</div>
+                        <div style="text-align: left;">
+                            <div style="font-weight: 600; font-size: 1.1rem;">Sarah Martinez</div>
+                            <div style="opacity: 0.8; font-size: 0.9rem;">Single Mom & Digital Marketer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Discovery Story -->
+    <section class="story-section" style="background: #f8fafc;">
+        <div class="container">
+            <div class="story-content">
+                <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 40px; color: var(--text-primary);">
+                    The $10,000 Mistake That Led to This Discovery
+                </h2>
+                
+                <div class="story-card">
+                    <p>
+                        Two years ago, I made a costly mistake that almost bankrupted my AdSense business. I was spending <strong>$500+ per day</strong> on Facebook ads, driving traffic to my sites, but my AdSense earnings couldn't keep up. I was losing money fast.
+                    </p>
+                    
+                    <p>
+                        After burning through <strong>$10,000 in just 20 days</strong>, I was forced to stop everything and figure out what was wrong. That's when I discovered the fatal flaw that 99% of AdSense publishers make...
+                    </p>
+                    
+                    <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; margin: 30px 0; border-radius: 8px;">
+                        <p style="font-size: 1.1rem; font-weight: 600; color: #856404; margin: 0;">
+                            <strong>The Discovery:</strong> Most people focus on getting more traffic, but the real money is in traffic QUALITY and ad optimization. I was getting the wrong type of visitors!
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Once I fixed this fundamental error and implemented the optimization techniques I'm about to share with you, my <strong>RPM (Revenue Per Mille) increased by 847%</strong> in just 14 days.
+                    </p>
+                    
+                    <p style="margin-bottom: 0;">
+                        That painful $10,000 lesson became the foundation of this system - and now it's helped thousands of students avoid the same expensive mistakes I made.
+                    </p>
+                </div>
+                
+                <div class="before-after">
+                    <div style="text-align: center; background: white; padding: 30px; border-radius: 16px; box-shadow: var(--shadow-soft);">
+                        <div style="font-size: 3rem; margin-bottom: 16px;">💸</div>
+                        <div style="font-size: 2rem; font-weight: 900; color: #e74c3c; margin-bottom: 8px;">$10,000</div>
+                        <div style="font-size: 1rem; color: var(--text-secondary);">Lost in 20 days</div>
+                    </div>
+                    <div style="text-align: center; background: white; padding: 30px; border-radius: 16px; box-shadow: var(--shadow-soft);">
+                        <div style="font-size: 3rem; margin-bottom: 16px;">🔍</div>
+                        <div style="font-size: 2rem; font-weight: 900; color: #f39c12; margin-bottom: 8px;">1 Discovery</div>
+                        <div style="font-size: 1rem; color: var(--text-secondary);">Changed everything</div>
+                    </div>
+                    <div style="text-align: center; background: white; padding: 30px; border-radius: 16px; box-shadow: var(--shadow-soft);">
+                        <div style="font-size: 3rem; margin-bottom: 16px;">📈</div>
+                        <div style="font-size: 2rem; font-weight: 900; color: #00b894; margin-bottom: 8px;">847%</div>
+                        <div style="font-size: 1rem; color: var(--text-secondary);">RPM increase</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 20px; color: var(--text-primary);">
+                Join <span class="highlight">2,847+ Students</span> Already Earning Daily with AdSense
+            </h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">
+                Real people, real results, real transformation in just 30 days
+            </p>
+            
+            <div class="proof-stats">
+                <div class="proof-stat">
+                    <div class="proof-number">$4,847</div>
+                    <div class="proof-label">Average Monthly Earnings</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="proof-number">18 Days</div>
+                    <div class="proof-label">Average Time to $100/Day</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="proof-number">327%</div>
+                    <div class="proof-label">Average Revenue Increase</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="proof-number">4.9★</div>
+                    <div class="proof-label">Student Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Turning Point Story -->
+    <section style="padding: var(--section-padding) 0; background: linear-gradient(135deg, #2d3436, #636e72); color: white; position: relative;">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+                <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 60px;">
+                    The Exact Moment I Realized This System Works for ANYONE
+                </h2>
+                
+                <div style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); padding: 50px 40px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.2); margin-bottom: 60px; text-align: left;">
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 24px;">
+                        Six months ago, I received a message that completely changed how I view this system. It was from Maria, a 67-year-old grandmother from Ohio who had never earned a penny online.
+                    </p>
+                    
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 24px;">
+                        She told me: <em style="color: #ffd700;">"My grandson convinced me to try your course. I'm terrible with computers, but I need extra income for my medications. I figured I'd give it 30 days."</em>
+                    </p>
+                    
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 24px;">
+                        Three weeks later, she sent me a screenshot: <strong style="color: #00b894;">$94.17 in a single day</strong> from AdSense. A 67-year-old grandmother with zero tech experience was out-earning people half her age who had been trying for years.
+                    </p>
+                    
+                    <div style="background: rgba(255, 215, 0, 0.1); border: 1px solid #ffd700; padding: 30px; border-radius: 16px; margin: 30px 0;">
+                        <p style="font-size: 1.3rem; font-weight: 600; color: #ffd700; margin-bottom: 16px; text-align: center;">
+                            Maria's Results in 30 Days:
+                        </p>
+                        <div class="before-after">
+                            <div>
+                                <div style="font-size: 1.8rem; font-weight: 900; color: #ffd700;">$0</div>
+                                <div style="font-size: 0.9rem; opacity: 0.8;">Starting point</div>
+                            </div>
+                            <div style="font-size: 1.5rem; color: #ffd700;">→</div>
+                            <div>
+                                <div style="font-size: 1.8rem; font-weight: 900; color: #ffd700;">$94.17</div>
+                                <div style="font-size: 0.9rem; opacity: 0.8;">Best single day</div>
+                            </div>
+                            <div style="font-size: 1.5rem; color: #ffd700;">→</div>
+                            <div>
+                                <div style="font-size: 1.8rem; font-weight: 900; color: #ffd700;">$1,847</div>
+                                <div style="font-size: 0.9rem; opacity: 0.8;">First month total</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 0;">
+                        That's when I knew this wasn't just a system for tech-savvy marketers or young entrepreneurs. <strong>This works for absolutely anyone</strong> willing to follow the step-by-step blueprint - regardless of age, experience, or technical skill.
+                    </p>
+                </div>
+                
+                <div style="text-align: center;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 30px; color: #ffd700;">
+                        If a 67-year-old grandmother can do it...
+                    </h3>
+                    <p style="font-size: 1.3rem; margin-bottom: 40px; opacity: 0.9;">
+                        What's stopping you from starting your own success story today?
+                    </p>
+                    <a href="https://javis1225.gumroad.com/l/Primeaura" class="cta-button" target="_blank">
+                        Start Your Success Story - $27
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Stop Leaving Money on the Table</h2>
+                <p class="section-subtitle">
+                    These common AdSense mistakes are costing you <strong>thousands</strong> every month
+                </p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">💸</div>
+                    <h3>Making Pennies While Others Make Thousands</h3>
+                    <p>You're stuck earning $2-5 per day while watching others celebrate their $200+ daily AdSense income. The difference? They know the optimization secrets you don't.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🚫</div>
+                    <h3>Constant Account Rejections & Suspensions</h3>
+                    <p>Your AdSense applications keep getting denied, or worse - your account gets suspended without warning. You're missing the critical approval strategies.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📉</div>
+                    <h3>Traffic Without Profits</h3>
+                    <p>Thousands of visitors but pathetic earnings. You have the audience but lack the monetization blueprint to turn clicks into cash.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: var(--text-primary);">The Complete 30-Day AdSense Transformation</h2>
+                <p class="section-subtitle" style="color: var(--text-secondary);">
+                    A proven step-by-step system that transforms AdSense beginners into $3,000+/month earners
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🎯 Week 1: Foundation & Approval</h3>
+                    <p>Master AdSense fundamentals and get approved instantly - even if you've been rejected multiple times. Learn the insider approval secrets that work every time.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🚀 Week 2: Traffic & Content Strategy</h3>
+                    <p>Discover the exact content types and SEO strategies that attract high-paying advertisers and drive premium traffic to your sites.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>💰 Week 3: Revenue Optimization</h3>
+                    <p>Advanced ad placement techniques, heat mapping strategies, and optimization methods that can triple your earnings in 24 hours.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📈 Week 4: Scaling & Automation</h3>
+                    <p>Scale to multiple profitable sites, automate your workflow, and build a sustainable AdSense empire that generates passive income.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success Stories That Speak Volumes</h2>
+                <p class="section-subtitle">Real transformations from real students in just 30 days</p>
+            </div>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <img src="ad1.jpg" alt="AdSense earnings screenshot showing $2,847 monthly revenue" loading="lazy">
+                        "This course completely transformed my financial situation. I went from $0 to $2,847 per month in AdSense revenue in just 8 weeks. The optimization strategies alone are worth 10x the course price."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <h4>Sarah Martinez</h4>
+                            <p>Digital Marketer • $2,847/month</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <img src="ad2.jpg" alt="AdSense dashboard showing $5,400 monthly earnings" loading="lazy">
+                        "I was making $3-5 per day before this course. Now I consistently earn $180+ daily. The step-by-step approach made everything crystal clear, even for a complete beginner like me."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Mike Rodriguez</h4>
+                            <p>Blogger • $5,400/month</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <img src="ad3.jpg" alt="Google AdSense payment screenshot for $4,200" loading="lazy">
+                        "Finally, a course that delivers on its promises! My AdSense income jumped from $200/month to $4,200/month following the exact blueprint. This changed my life."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div class="author-info">
+                            <h4>Jennifer Lopez</h4>
+                            <p>Content Creator • $4,200/month</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risk Reversal Section -->
+    <section class="risk-reversal">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 40px; font-weight: 800;">
+                Common Concerns? We've Got You Covered
+            </h2>
+            
+            <div class="objection-grid">
+                <div class="objection-card">
+                    <h3>"What if I'm a complete beginner?"</h3>
+                    <div class="objection-answer">PERFECT!</div>
+                    <p>This course is designed for beginners. We start from absolute zero and take you step-by-step to advanced strategies. No experience required.</p>
+                </div>
+                
+                <div class="objection-card">
+                    <h3>"What if I don't have a website?"</h3>
+                    <div class="objection-answer">NO PROBLEM!</div>
+                    <p>We show you exactly how to create profitable websites from scratch, including templates and done-for-you content strategies.</p>
+                </div>
+                
+                <div class="objection-card">
+                    <h3>"What if AdSense rejects me again?"</h3>
+                    <div class="objection-answer">WE GUARANTEE APPROVAL!</div>
+                    <p>Our proven approval system has a 98.2% success rate. Follow our blueprint and get approved, or we'll personally help you until you do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="countdown-title">⚡ FLASH SALE EXPIRES IN:</h2>
+            <p class="countdown-subtitle">Don't miss your chance to save $70 - Price increases automatically!</p>
+            
+            <div class="countdown-timer" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">01</span>
+                    <span class="countdown-label">Days</span>
+                    <div class="countdown-progress" id="days-progress" style="width: 50%;"></div>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">23</span>
+                    <span class="countdown-label">Hours</span>
+                    <div class="countdown-progress" id="hours-progress" style="width: 75%;"></div>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">45</span>
+                    <span class="countdown-label">Minutes</span>
+                    <div class="countdown-progress" id="minutes-progress" style="width: 25%;"></div>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">32</span>
+                    <span class="countdown-label">Seconds</span>
+                    <div class="countdown-progress" id="seconds-progress" style="width: 60%;"></div>
+                </div>
+            </div>
+            
+            <div class="countdown-warning" id="countdownWarning">
+                <p style="font-size: 1.1rem; margin: 0; font-weight: 600;">
+                    🔒 Your price is locked in once you purchase - no future price increases
+                </p>
+            </div>
+            
+            <div class="countdown-benefits">
+                <div class="countdown-benefit">
+                    <span class="countdown-benefit-icon">💰</span>
+                    <span>Save $70 (72% OFF)</span>
+                </div>
+                <div class="countdown-benefit">
+                    <span class="countdown-benefit-icon">🚀</span>
+                    <span>Instant Access</span>
+                </div>
+                <div class="countdown-benefit">
+                    <span class="countdown-benefit-icon">🛡️</span>
+                    <span>60-Day Guarantee</span>
+                </div>
+                <div class="countdown-benefit">
+                    <span class="countdown-benefit-icon">🔥</span>
+                    <span>Limited Time Only</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="pricing-container">
+                <div class="price-tag">LIMITED TIME OFFER</div>
+                
+                <h2 style="font-size: 2.5rem; margin-bottom: 40px; color: var(--text-primary); font-weight: 800;">
+                    Transform Your AdSense Income Today
+                </h2>
+                
+                <div class="pricing-card">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; font-weight: 700;">
+                        Complete AdSense Mastery System
+                    </h3>
+                    
+                    <div class="price-display">
+                        <div class="original-price">Regular Price: $97</div>
+                        <div class="current-price">$27</div>
+                        <div class="savings-badge">Save $70 (72% OFF)</div>
+                    </div>
+                    
+                    <ul class="features-list">
+                        <li><span class="check">✓</span>30-day step-by-step video course</li>
+                        <li><span class="check">✓</span>AdSense approval templates & checklists</li>
+                        <li><span class="check">✓</span>High-paying niche research tools</li>
+                        <li><span class="check">✓</span>Revenue optimization calculator</li>
+                        <li><span class="check">✓</span>Private community access</li>
+                        <li><span class="check">✓</span>Live Q&A sessions with experts</li>
+                        <li><span class="check">✓</span>Lifetime updates included</li>
+                        <li><span class="check">✓</span>60-day money-back guarantee</li>
+                    </ul>
+                    
+                    <a href="https://javis1225.gumroad.com/l/Primeaura" class="cta-button" style="width: 100%; justify-content: center; margin-top: 20px;" target="_blank">
+                        ENROLL NOW - SAVE $70
+                    </a>
+                    
+                    <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">
+                        Secure checkout • Instant access • 60-day guarantee
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="bonus-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Exclusive Bonuses Worth $7,397+</h2>
+                <p class="section-subtitle">
+                    Get these incredible bonuses when you enroll today - worth more than 300x the course price
+                </p>
+            </div>
+            
+            <div class="bonus-grid">
+                <div class="bonus-item">
+                    <div class="bonus-value">Worth: $1,000</div>
+                    <h3>✅ ADSENSE ARBITRAGE MASTERCLASS</h3>
+                    <p>Master Google AdSense & Facebook traffic arbitrage strategies to scale your earnings exponentially. Learn advanced techniques for profitable paid traffic campaigns.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">Worth: $900</div>
+                    <h3>✅🌟 The YouTube Business Blueprint of Magnates Media</h3>
+                    <p>Complete system for building a profitable YouTube channel that generates massive AdSense revenue. Proven strategies from one of the most successful YouTube channels.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">Worth: $1,400</div>
+                    <h3>✅ The Complete Web Developer Bootcamp - Beginner to Expert</h3>
+                    <p>Learn to build high-converting websites from scratch that maximize ad revenue and user engagement. Complete web development training from zero to hero.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">Worth: $2,497</div>
+                    <h3>✅🔥 ZARAK – COLD TRAFFIC COPYWRITING COURSE</h3>
+                    <p>Master the psychology of copywriting that converts cold traffic into engaged visitors and AdSense clicks. Premium copywriting training worth thousands.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">Worth: $1,500</div>
+                    <h3>✅📌 FABIAN MARKL – AI AUTOMATIONS & AGENT TEMPLATES</h3>
+                    <p>Cutting-edge AI tools and templates to automate your AdSense business and scale efficiently. Revolutionary AI automation strategies for maximum productivity.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <h3 style="font-size: 2rem; margin-bottom: 20px;">
+                    Total Bonus Value: <span style="color: #ffd700;">$7,297</span>
+                </h3>
+                <p style="font-size: 1.3rem; opacity: 0.9;">
+                    You get everything for just $27 (normally $7,394 total value)
+                </p>
+                <p style="font-size: 1.1rem; opacity: 0.8; margin-top: 16px;">
+                    That's a savings of <strong style="color: #ffd700;">$7,367</strong> - over 99% off!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee">
+        <div class="container">
+            <div class="guarantee-badge">60-Day Money-Back Guarantee</div>
+            <h2>
+                Your Success is 100% Guaranteed
+            </h2>
+            <p>
+                If you don't see a significant increase in your AdSense earnings within 60 days of implementing our strategies, we'll refund every single penny. No questions asked, no hoops to jump through.
+            </p>
+            <p>
+                We're so confident this system will transform your AdSense income that we're willing to take all the risk.
+            </p>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="content-section" style="text-align: center; background: #f8fafc; padding: var(--section-padding) 0;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 30px; color: var(--text-primary); font-weight: 800;">
+                Don't Let Another Day Pass Without Taking Action
+            </h2>
+            <p style="font-size: 1.3rem; color: var(--text-secondary); margin-bottom: 50px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Every day you wait is another day of lost AdSense revenue. Join the 2,847+ students who've already transformed their income with our proven system.
+            </p>
+            
+            <a href="https://javis1225.gumroad.com/l/Primeaura" class="cta-button" style="font-size: 1.4rem; padding: 24px 60px;" target="_blank">
+                GET INSTANT ACCESS - $27 (Save $70)
+            </a>
+            
+            <p style="margin-top: 30px; color: var(--text-secondary);">
+                ⏰ Limited time offer • ✅ Instant access • 🔒 60-day guarantee
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>Ready to Transform Your AdSense Income?</h3>
+                <p>
+                    Join thousands of successful students who've mastered Google AdSense with our proven system.
+                </p>
+                <a href="https://javis1225.gumroad.com/l/Primeaura" class="cta-button" target="_blank">
+                    Start Your Transformation Today
+                </a>
+                <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #333;">
+                    <div class="footer-links">
+                        <a href="#privacy" onclick="showPrivacyPolicy()">Privacy Policy</a>
+                        <a href="#terms" onclick="showTermsConditions()">Terms & Conditions</a>
+                        <a href="mailto:emmanuelgbajavi@gmail.com">Contact</a>
+                    </div>
+                    <p style="opacity: 0.6; font-size: 0.9rem; margin: 20px 0 0;">
+                        © 2024 AdSense Mastery. All rights reserved. | 60-Day Money-Back Guarantee
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Privacy Policy Modal -->
+    <div id="privacyModal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>Privacy Policy</h2>
+                <button class="modal-close" onclick="closeModal('privacyModal')" aria-label="Close privacy policy">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p><strong>Last Updated:</strong> December 2024</p>
+                
+                <h3>1. Information We Collect</h3>
+                <p>We collect information you provide directly to us, such as when you:</p>
+                <ul>
+                    <li>Subscribe to our email list</li>
+                    <li>Purchase our products or services</li>
+                    <li>Contact us for support</li>
+                    <li>Participate in surveys or promotions</li>
+                </ul>
+                
+                <h3>2. How We Use Your Information</h3>
+                <p>We use the information we collect to:</p>
+                <ul>
+                    <li>Provide, maintain, and improve our services</li>
+                    <li>Process transactions and send related information</li>
+                    <li>Send you technical notices and support messages</li>
+                    <li>Communicate with you about products, services, and promotional offers</li>
+                    <li>Monitor and analyze trends and usage</li>
+                </ul>
+                
+                <h3>3. Information Sharing</h3>
+                <p>We do not sell, trade, or otherwise transfer your personal information to third parties except:</p>
+                <ul>
+                    <li>With your explicit consent</li>
+                    <li>To trusted service providers who assist us in operating our website</li>
+                    <li>When required by law or to protect our rights</li>
+                </ul>
+                
+                <h3>4. Data Security</h3>
+                <p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+                
+                <h3>5. Cookies and Tracking</h3>
+                <p>We use cookies and similar tracking technologies to enhance your experience on our website. This includes:</p>
+                <ul>
+                    <li>Essential cookies for website functionality</li>
+                    <li>Analytics cookies to understand how you use our site</li>
+                    <li>Marketing cookies for personalized advertising (Facebook Pixel)</li>
+                </ul>
+                
+                <h3>6. Email Communications</h3>
+                <p>By subscribing to our email list, you consent to receive:</p>
+                <ul>
+                    <li>Educational content about AdSense and digital marketing</li>
+                    <li>Product updates and announcements</li>
+                    <li>Promotional offers and discounts</li>
+                </ul>
+                <p>You can unsubscribe at any time using the link in any email.</p>
+                
+                <h3>7. Third-Party Services</h3>
+                <p>Our website integrates with third-party services including:</p>
+                <ul>
+                    <li>Kit.com (ConvertKit) for email marketing</li>
+                    <li>Facebook Pixel for advertising</li>
+                    <li>Gumroad for payment processing</li>
+                </ul>
+                <p>Each service has its own privacy policy governing the use of your information.</p>
+                
+                <h3>8. Your Rights</h3>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access the personal information we hold about you</li>
+                    <li>Request correction of inaccurate information</li>
+                    <li>Request deletion of your personal information</li>
+                    <li>Opt-out of marketing communications</li>
+                </ul>
+                
+                <h3>9. Children's Privacy</h3>
+                <p>Our services are not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+                
+                <h3>10. Contact Us</h3>
+                <p>If you have questions about this Privacy Policy, please contact us at: <a href="mailto:emmanuelgbajavi@gmail.com">emmanuelgbajavi@gmail.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms & Conditions Modal -->
+    <div id="termsModal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>Terms & Conditions</h2>
+                <button class="modal-close" onclick="closeModal('termsModal')" aria-label="Close terms and conditions">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p><strong>Last Updated:</strong> December 2024</p>
+                
+                <h3>1. Acceptance of Terms</h3>
+                <p>By accessing and using this website and purchasing our products, you accept and agree to be bound by the terms and provision of this agreement.</p>
+                
+                <h3>2. Products and Services</h3>
+                <p>We provide educational materials and courses related to Google AdSense and digital marketing. All content is for educational purposes only.</p>
+                
+                <h3>3. No Guarantees of Results</h3>
+                <p>While we share strategies that have worked for us and our students, we cannot guarantee specific results. Your success depends on many factors including:</p>
+                <ul>
+                    <li>Your effort and dedication</li>
+                    <li>Market conditions</li>
+                    <li>Your specific circumstances</li>
+                    <li>Changes to advertising platforms</li>
+                </ul>
+                
+                <h3>4. Refund Policy</h3>
+                <p>We offer a 60-day money-back guarantee. To request a refund:</p>
+                <ul>
+                    <li>Contact us within 60 days of purchase</li>
+                    <li>Provide proof that you've implemented the strategies</li>
+                    <li>Show documentation of your efforts</li>
+                </ul>
+                <p>Refunds will be processed within 7-10 business days after approval.</p>
+                
+                <h3>5. Intellectual Property</h3>
+                <p>All content, materials, and courses are protected by copyright and other intellectual property laws. You may not:</p>
+                <ul>
+                    <li>Reproduce or distribute our content without permission</li>
+                    <li>Share login credentials with others</li>
+                    <li>Resell or redistribute our materials</li>
+                </ul>
+                
+                <h3>6. User Conduct</h3>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Use our services for any illegal purpose</li>
+                    <li>Violate any applicable laws or regulations</li>
+                    <li>Infringe on the rights of others</li>
+                    <li>Transmit viruses or harmful code</li>
+                </ul>
+                
+                <h3>7. Disclaimers</h3>
+                <p>Our educational materials are provided "as is" without warranties of any kind. We disclaim all warranties, express or implied, including merchantability and fitness for a particular purpose.</p>
+                
+                <h3>8. Limitation of Liability</h3>
+                <p>In no event shall AdSense Mastery be liable for any indirect, incidental, special, or consequential damages arising from your use of our products or services.</p>
+                
+                <h3>9. AdSense Compliance</h3>
+                <p>You are responsible for complying with Google AdSense policies and all applicable laws. We are not responsible if your AdSense account is suspended or terminated.</p>
+                
+                <h3>10. Changes to Terms</h3>
+                <p>We reserve the right to modify these terms at any time. Changes will be effective immediately upon posting on this website.</p>
+                
+                <h3>11. Affiliate Disclosure</h3>
+                <p>This website may contain affiliate links. We may earn a commission if you purchase products through these links, at no additional cost to you.</p>
+                
+                <h3>12. Governing Law</h3>
+                <p>These terms are governed by and construed in accordance with applicable laws, without regard to conflict of law principles.</p>
+                
+                <h3>13. Contact Information</h3>
+                <p>If you have any questions about these Terms & Conditions, please contact us at: <a href="mailto:emmanuelgbajavi@gmail.com">emmanuelgbajavi@gmail.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Modal functionality
+        function showPrivacyPolicy() {
+            document.getElementById('privacyModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function showTermsConditions() {
+            document.getElementById('termsModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking outside
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeModal(e.target.id);
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const activeModal = document.querySelector('.modal-overlay.active');
+                if (activeModal) {
+                    closeModal(activeModal.id);
+                }
+            }
+        });
+
+        // Countdown Timer
+        function updateCountdown() {
+            // Set the date we're counting down to (24 hours from now)
+            const countDownDate = new Date().getTime() + (24 * 60 * 60 * 1000);
+            
+            // Update the count down every 1 second
+            const timer = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+                
+                // Calculate time remaining
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                // Update display
+                document.getElementById("days").textContent = String(days).padStart(2, '0');
+                document.getElementById("hours").textContent = String(hours).padStart(2, '0');
+                document.getElementById("minutes").textContent = String(minutes).padStart(2, '0');
+                document.getElementById("seconds").textContent = String(seconds).padStart(2, '0');
+                
+                // Update progress bars
+                document.getElementById("days-progress").style.width = ((24 - days) / 24 * 100) + "%";
+                document.getElementById("hours-progress").style.width = ((24 - hours) / 24 * 100) + "%";
+                document.getElementById("minutes-progress").style.width = ((60 - minutes) / 60 * 100) + "%";
+                document.getElementById("seconds-progress").style.width = ((60 - seconds) / 60 * 100) + "%";
+                
+                // Add urgent class when time is low
+                if (hours < 1) {
+                    document.querySelectorAll('.countdown-number').forEach(num => {
+                        num.classList.add('urgent');
+                    });
+                }
+                
+                // If the count down is over
+                if (distance < 0) {
+                    clearInterval(timer);
+                    document.getElementById("countdownWarning").innerHTML = '<p style="font-size: 1.2rem; margin: 0; font-weight: 700; color: #e74c3c;">⚠️ OFFER EXPIRED - Price has returned to $97</p>';
+                    document.getElementById("countdownWarning").classList.add('expired');
+                }
+            }, 1000);
+        }
+        
+        // Initialize countdown when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCountdown();
+        });
+
+        // Track button clicks for analytics
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Facebook Pixel tracking
+                if (typeof fbq !== 'undefined') {
+                    fbq('track', 'AddToCart', {
+                        content_name: 'AdSense Mastery Course',
+                        content_category: 'Digital Course',
+                        value: 27.00,
+                        currency: 'USD'
+                    });
+                }
+            });
+        });
+
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add loading animation to CTA buttons
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function() {
+                this.style.opacity = '0.8';
+                this.innerHTML = '🔄 Processing...';
+                setTimeout(() => {
+                    this.style.opacity = '1';
+                }, 500);
+            });
+        });
+    </script>
+</body>
